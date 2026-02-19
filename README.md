@@ -9,7 +9,7 @@ This repository contains **only the frontend**, built using React, TypeScript, a
 ## 🖼️ Screenshots (UI Preview)
 
 ### 🏠 Home Page
-<p align="center">
+<p align="center">   
   <img src="Home.png" width="90%" />
   <img src="homea.png" width="45%" />
   <img src="homeb.png" width="45%" />
