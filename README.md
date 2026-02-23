@@ -4,7 +4,7 @@ KarigarHub is a **modern frontend UI** for a handicraft marketplace platform des
 This repository contains **only the frontend**, built using React, TypeScript, and Tailwind CSS with a strong focus on clean UI/UX and responsiveness.  
 
 ---
-
+ 
 
 ## 🖼️ Screenshots (UI Preview)
 
